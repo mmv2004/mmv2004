@@ -1,45 +1,26 @@
-![Максим Мерзляков — Fullstack developer](assets/header.png)
+![Максим Мерзляков — Python / Fullstack Developer](assets/cover.svg)
 
-Разрабатываю веб-приложения для бизнеса. Делал CRM для фотографов и детейлинг-студии, мини-приложение магазина во ВКонтакте и ботов для Telegram. В проектах занимаюсь структурой данных, API, интерфейсом и проверкой пользовательских сценариев.
+**Челябинск · Открыт к удалённой работе**
 
-**Челябинск · Открыт к удалённой работе** · [Написать на почту](mailto:mmv2004@yandex.ru)
+[Портфолио](https://mmv2004.github.io/mmv2004/) · [Демо Margin Lab](https://mmv2004.github.io/mmv2004/margin.html) · [mmv2004@yandex.ru](mailto:mmv2004@yandex.ru)
 
-## Три проекта для знакомства
+Для частных заказчиков и малого бизнеса выполнил более 20 проектов. Несколько фотографов используют мою CRM для бронирования съёмок и работы с клиентами. Для детейлинг-студии я связал историю обслуживания автомобилей, складской учёт и расчёт зарплат в одной системе.
 
-Ниже — открытая демонстрация CRM и два самостоятельных учебных проекта с синтетическими данными.
+Проектирую базы данных и API, разрабатываю интерфейсы и разворачиваю приложения на сервере. В двух командных проектах отвечаю за архитектуру, распределение задач и проверку результата.
 
-### [Доска заказов](https://github.com/mmv2004/DetailingStudio)
+**Основной стек** — Python, Django, Django REST Framework, PostgreSQL, TypeScript, React, Next.js и Docker.
 
-**Django · ORM · SQLite**
+## Избранные проекты
 
-У мастеров меняются статусы заказов, а менеджер видит сумму выполненных работ. В изолированном тесте отчёта для десяти мастеров после оптимизации выполняется один SQL-запрос вместо 21.
+В открытом доступе — упрощённые версии CRM и два отдельных проекта для демонстрации технических решений. Данные в примерах тестовые.
 
-[![Доска заказов](assets/studio.png)](https://github.com/mmv2004/DetailingStudio)
+| Проект | Что можно проверить |
+| --- | --- |
+| [Detailing Studio](https://github.com/mmv2004/DetailingStudio) · Django | [Расчёт начислений](https://github.com/mmv2004/DetailingStudio/blob/main/studio_api/views.py) одним запросом ORM. В тесте на десяти мастерах число SQL-запросов снизилось с 21 до 1. |
+| [Relay Desk](https://github.com/mmv2004/relay-desk) · FastAPI | [Тест параллельных запросов](https://github.com/mmv2004/relay-desk/blob/main/test_api.py) проверяет, что четыре запроса с одним ключом создают одну запись. |
+| [Margin Lab](https://github.com/mmv2004/margin-lab) · React и TypeScript | [Калькулятор в браузере](https://mmv2004.github.io/mmv2004/margin.html) показывает, как скидка, комиссия и доставка меняют прибыль по каждому товару. |
+| [PhotoHub](https://github.com/mmv2004/photohub) · Django | [Календарь](https://github.com/mmv2004/photohub/blob/master/calendar_app/views.py) выбирает съёмки текущего фотографа вместе с данными клиентов и студий. |
 
-### [Relay Desk](https://github.com/mmv2004/relay-desk)
+## Интеграции
 
-**Python · FastAPI · SQLite**
-
-Как принять четыре одинаковых события и сохранить одну запись? В этом стенде можно посмотреть журнал попыток и повторить неудачную доставку. Ответы получателя моделируются.
-
-[![Relay Desk](assets/relay.png)](https://github.com/mmv2004/relay-desk)
-
-### [Margin Lab](https://github.com/mmv2004/margin-lab)
-
-**React · TypeScript · esbuild**
-
-Какие товары останутся прибыльными после скидки? Меняйте комиссию и доставку, сравнивайте сценарии и выгружайте расчёт в CSV. Данные вымышлены.
-
-[![Margin Lab](assets/margin.png)](https://github.com/mmv2004/margin-lab)
-
-## Ещё несколько примеров
-
-| Задача | Репозиторий | Технологии |
-|---|---|---|
-| Расписание фотографа | [PhotoHub](https://github.com/mmv2004/photohub) | Django, SQLite |
-| Запись в студию звукозаписи | [Studio Booking](https://github.com/mmv2004/AssetMabager) | React, Express, Drizzle |
-| Корзина интернет-магазина | [Russian Fury](https://github.com/mmv2004/RussianFury) | Django, PostgreSQL |
-| Планирование сеансов в Telegram | [StudioBook](https://github.com/mmv2004/StudioBookTGBot) | aiogram, SQLAlchemy |
-| Обработка анкет по шкалам | [Опросники](https://github.com/mmv2004/BernautDetector) | Django, ORM |
-
-Использую ИИ при разработке и проверяю изменения тестами и ручными сценариями. Код для демонстрации храню отдельно от данных заказчиков.
+[Онлайн-запись в студию](https://github.com/mmv2004/AssetMabager) · [Бронирование в Telegram](https://github.com/mmv2004/StudioBookTGBot) · [Магазин VK](https://github.com/mmv2004/RussianFury)
