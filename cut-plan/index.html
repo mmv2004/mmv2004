@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Раскрой · линейные заготовки</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong
+        ><svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" fill="#ee5b34" rx="8" />
+          <path d="M8 11h20L24 18H8ZM12 29l4-7h16v7Z" fill="#fff" />
+          <path d="M12 32L29 8" stroke="#fff" stroke-width="2" /></svg
+        >Раскрой</strong
+      >
+      <span>Линейные заготовки</span>
+      <nav>
+        <button id="print" class="outline">Печать</button>
+        <button id="export">
+          <svg
+            aria-hidden="true"
+            width="17"
+            height="17"
+            viewBox="0 0 18 18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M9 1v10m-4-4 4 4 4-4M2 12v4h14v-4" /></svg
+          >Скачать CSV
+        </button>
+      </nav>
+    </header>
+    <main>
+      <aside>
+        <h2>Параметры</h2>
+        <div class="settings">
+          <label
+            >Длина, мм<input id="stock" type="number" min="1" step="1"
+          /></label>
+          <label
+            >Пропил, мм<input id="kerf" type="number" min="0" step="1"
+          /></label>
+        </div>
+        <label class="save"
+          >Сохранять остатки от<input
+            type="number"
+            id="keep"
+            min="0"
+            step="1"
+          />мм</label
+        >
+        <hr />
+        <div class="title">
+          <h2>Детали</h2>
+          <button class="link" id="reset">Пример</button>
+        </div>
+        <div class="line labels">
+          <span></span><span>Длина, мм</span><span>Кол-во</span>
+        </div>
+        <div id="rows"></div>
+        <button class="outline" id="add">＋ Добавить позицию</button>
+        <details>
+          <summary>Как устроен расчёт</summary>
+          <p>
+            Размеры в целых миллиметрах. Торцы считаются готовыми. Для отделения
+            остатка нужен полный пропил. Если деталь заканчивается на заводском
+            торце, последний рез не нужен.
+          </p>
+          <p>
+            Цель — меньше заготовок одной длины. Порог сохранения влияет только
+            на учёт остатков. Проверяйте размеры перед работой.
+          </p>
+        </details>
+      </aside>
+      <section>
+        <div class="title">
+          <h1>Карта раскроя</h1>
+          <span id="status"></span>
+        </div>
+        <div id="error" role="alert" hidden></div>
+        <div id="plan">
+          <div id="numbers" aria-live="polite"></div>
+          <div id="sheet">
+            <div class="title">
+              <h2 id="heading"></h2>
+              <span class="units">мм</span>
+            </div>
+            <div id="ruler" aria-hidden="true"></div>
+            <div id="bars"></div>
+            <footer>
+              <span><i class="hatch"></i>Сохранить</span
+              ><span><i class="waste"></i>Обрезь</span><span id="loss"></span>
+            </footer>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
